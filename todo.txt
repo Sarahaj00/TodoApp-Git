@@ -1,5 +1,5 @@
-Software Engineering lernen
-Einkaufen gehen
-Hausübung erledigen
-Arzttermin ausmachen
-Katze füttern
+[hoch] Software Engineering lernen
+[mittel] Einkaufen gehen
+[niedrig] Hausübung erledigen
+[mittel] Arzttermin ausmachen
+[hoch] Katze füttern
