@@ -32,3 +32,14 @@ git restore <datei> verwirft die Änderungen im Working Directory und stellt die
 
 **Welche Änderungen gehen beim Wiederherstellen einer Datei verloren?**
 Alle Änderungen, die seit dem letzten Commit gemacht und noch nicht committet wurden, gehen unwiderruflich verloren, weil Git sie nirgends gespeichert hat. Bereits committete Inhalte bleiben dagegen erhalten.
+
+## Szenario 4: Ein neues Feature entwickeln (Branching)
+
+**Warum verwendet man Branches?**
+Ein Branch ist eine eigene Entwicklungslinie. Man kann darauf Änderungen machen, ohne die Hauptversion zu verändern. So bleibt main lauffähig, während an neuen Funktionen oder Fehlerkorrekturen gearbeitet wird, und mehrere Leute können parallel an verschiedenen Dingen arbeiten.
+
+**Was passiert mit den Dateien beim Wechsel zwischen Branches?**
+Git passt das Working Directory an den Stand des gewählten Branches an. Dateien, die sich unterscheiden, werden automatisch ausgetauscht. In unserem Fall steht in todo.txt auf feature-priorities die Liste mit Prioritäten, auf main wieder die ursprüngliche Liste.
+
+**Welche Vorteile bietet die Entwicklung neuer Funktionen in eigenen Branches?**
+Die stabile Version bleibt unverändert, unfertiger Code landet nicht versehentlich in main, Änderungen lassen sich einzeln prüfen und bei Bedarf wieder verwerfen, und später können sie gezielt mit einem Merge übernommen werden.
