@@ -56,3 +56,14 @@ Ein Fast-Forward-Merge ist möglich, wenn der Zielbranch seit der Abzweigung kei
 
 **Warum kann ein Branch nach einem erfolgreichen Merge gelöscht werden?**
 Ein Branch ist nur ein Zeiger auf einen Commit. Alle seine Commits gehören nach dem Merge zur Historie von main und gehen deshalb nicht verloren. Mit git branch -d wird nur der Zeiger entfernt. Git verweigert das Löschen, wenn der Branch noch nicht gemergt ist.
+
+## Szenario 6: Einen Merge-Konflikt lösen
+
+**Wann entsteht ein Merge-Konflikt?**
+Ein Merge-Konflikt entsteht, wenn zwei Branches dieselbe Stelle einer Datei unterschiedlich geändert haben und Git nicht entscheiden kann, welche Version gelten soll. In unserem Fall wurde die Überschrift in README.md auf feature-layout und auf main verschieden verändert.
+
+**Wie kennzeichnet Git widersprüchliche Änderungen?**
+Git schreibt beide Varianten in die Datei und markiert sie mit <<<<<<< HEAD, ======= und >>>>>>> Branchname. Zwischen <<<<<<< und ======= steht die Version des aktuellen Branches, zwischen ======= und >>>>>>> die Version des einzufügenden Branches. Mit git status werden solche Dateien als both modified angezeigt.
+
+**Wie kann ein Merge-Konflikt aufgelöst werden?**
+Man öffnet die Datei, entscheidet sich für eine Version oder kombiniert beide, löscht die Markierungen und speichert. Danach markiert man die Datei mit git add als gelöst und schließt den Merge mit git commit ab.
