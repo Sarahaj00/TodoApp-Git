@@ -3,4 +3,3 @@
 [niedrig] Hausübung erledigen
 [mittel] Arzttermin ausmachen
 [hoch] Katze füttern
-FEHLER: diese Zeile ist kaputt
