@@ -67,3 +67,14 @@ Git schreibt beide Varianten in die Datei und markiert sie mit <<<<<<< HEAD, ===
 
 **Wie kann ein Merge-Konflikt aufgelöst werden?**
 Man öffnet die Datei, entscheidet sich für eine Version oder kombiniert beide, löscht die Markierungen und speichert. Danach markiert man die Datei mit git add als gelöst und schließt den Merge mit git commit ab.
+
+## Szenario 7: Einen Fehler in der Versionsgeschichte korrigieren
+
+**Wie funktioniert git revert?**
+git revert <commit> erzeugt einen neuen Commit, der die Änderungen des angegebenen Commits genau umkehrt. Die ursprüngliche Änderung bleibt in der Historie erhalten, ihre Wirkung wird aber wieder aufgehoben.
+
+**Warum wird beim Revert ein neuer Commit erzeugt?**
+Git verändert bereits vorhandene Commits nicht, sondern hängt nur neue an. Durch den neuen Commit bleibt die Historie vollständig und nachvollziehbar, und man sieht, dass und warum ein Fehler zurückgenommen wurde. Das ist besonders wichtig, wenn die Commits schon mit anderen geteilt wurden.
+
+**Was ist der Unterschied zwischen git revert und git reset?**
+git revert macht einen Commit durch einen neuen Gegen-Commit rückgängig und lässt die Historie unverändert. git reset verschiebt dagegen den Branch auf einen früheren Commit und entfernt dadurch spätere Commits aus der Historie. Bei bereits veröffentlichten Commits ist revert deshalb sicherer, weil es die Historie anderer nicht durcheinanderbringt.
