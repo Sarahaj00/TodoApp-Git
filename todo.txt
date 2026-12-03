@@ -4,3 +4,4 @@
 [mittel] Arzttermin ausmachen
 [hoch] Katze füttern
 Änderung von GitHub
+Änderungen in VS Code
