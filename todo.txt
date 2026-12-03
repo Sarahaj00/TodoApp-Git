@@ -3,3 +3,4 @@
 [niedrig] Hausübung erledigen
 [mittel] Arzttermin ausmachen
 [hoch] Katze füttern
+Änderung von GitHub
