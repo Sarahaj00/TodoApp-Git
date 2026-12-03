@@ -89,3 +89,14 @@ Wenn man mitten in der Arbeit ist und kurzfristig den Branch wechseln oder etwas
 
 **Was ist der Unterschied zwischen git stash apply und git stash pop?**
 Beide stellen die gesicherten Änderungen wieder her. git stash pop entfernt den Eintrag danach aus der Stash-Liste, git stash apply lässt ihn dort stehen, sodass man die Änderungen z. B. auf mehreren Branches anwenden kann.
+
+## Szenario 9: Mit einem Remote-Repository arbeiten
+
+**Was ist der Unterschied zwischen einem lokalen und einem Remote-Repository?**
+Das lokale Repository liegt auf dem eigenen Rechner, und man kann damit auch ohne Internet committen. Ein Remote-Repository liegt auf einem Server, z. B. bei GitHub, und dient als gemeinsame Ablage, über die mehrere Personen ihre Arbeit austauschen können.
+
+**Worin unterscheiden sich git fetch und git pull?**
+git fetch lädt neue Commits vom Remote-Repository herunter, verändert aber weder den aktuellen Branch noch die Dateien im Working Directory. git pull macht zuerst ein fetch und führt die Änderungen danach in den aktuellen Branch zusammen (merge).
+
+**Was passiert bei git push?**
+git push überträgt die lokalen Commits des aktuellen Branches an das Remote-Repository, sodass andere sie dort sehen und abholen können. Es wird nur abgelehnt, wenn im Remote-Repository neuere Commits liegen, die man lokal noch nicht hat.
